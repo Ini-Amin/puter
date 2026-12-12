@@ -280,3 +280,14 @@ Recipes are tested, copy-pasteable patterns for a task, one layer above the per-
 - **i18n every user-facing string.** No hardcoded UI text — use `i18n('key')` and add the key to [src/gui/src/i18n/translations/en.js](src/gui/src/i18n/translations/en.js).
 - **Shared logic goes in helpers/services.** Reusable non-UI logic belongs in [src/gui/src/helpers/](src/gui/src/helpers/) or [src/gui/src/services/](src/gui/src/services/), not copy-pasted between windows.
 - **Tests.** Vitest is wired for the GUI (`src/**/*.test.js`; see [appOrder.test.js](src/gui/src/UI/Dashboard/appOrder.test.js) for the shape). Extract pure logic into functions and test those. Desktop behavior driven through puter.js (`puter.ui.*`) is covered by the Playwright harness in [src/puter-js/tests/e2e/](src/puter-js/tests/e2e/) — add a spec there when you change how the desktop renders SDK-driven UI.
+
+---
+
+## Fork-local scan brief
+
+This fork is used for a security scan against the Puter bug bounty.
+Before scanning or auditing this repository, read `BOUNTY-SCAN-BRIEF.md`
+and `BUG-BOUNTY.md` in the root: they define scope, eligibility, known
+non-issues to suppress, priority surfaces, and the output format for
+findings. Findings must be reported privately to security@puter.com,
+never as public issues or pull requests.
